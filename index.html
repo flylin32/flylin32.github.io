@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ssNote — Android note-taking app</title>
+<meta name="description" content="ssNote is a focused Android note-taking app built around tags and outline navigation, with a floating tag window for quick capture.">
 <style>
   * { box-sizing:border-box; }
   body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:#1b1f2a; background:#f5f6fa; line-height:1.7; }
@@ -19,11 +20,15 @@
   main { padding:36px 20px 60px; }
   .card { background:#fff; border:1px solid #e6e8f0; border-radius:14px; padding:26px; margin-bottom:18px; }
   h2 { font-size:18px; margin:0 0 10px; }
+  h3 { font-size:15px; margin:18px 0 6px; }
   ul { padding-left:20px; margin:8px 0 0; }
   li { margin:6px 0; }
   .price { font-size:30px; font-weight:700; }
   .price small { font-size:14px; font-weight:500; color:#5b6274; }
   .muted { color:#5b6274; font-size:14px; }
+  .steps { counter-reset:step; list-style:none; padding-left:0; }
+  .steps li { counter-increment:step; padding-left:34px; position:relative; margin:10px 0; }
+  .steps li::before { content:counter(step); position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%; background:#6c5ce7; color:#fff; font-size:13px; font-weight:700; text-align:center; line-height:22px; }
   a { color:#6c5ce7; }
   footer { color:#5b6274; font-size:13px; padding:0 20px 44px; }
 </style>
@@ -46,20 +51,51 @@
 <main class="wrap">
   <div class="card">
     <h2>What is ssNote?</h2>
-    <p>ssNote is a fast, offline-first note app built around two ideas: tags instead of folders, and an outline that always tells you where you are. Notes stay on your device.</p>
+    <p>ssNote is a fast, offline-first note app built around two ideas: tags instead of folders, and an outline that always tells you where you are. Notes stay on your device — there is no account and no cloud sync.</p>
     <ul>
-      <li>Tag-based organization with quick tag highlighting</li>
-      <li>Outline navigation for long notes</li>
+      <li>Tag-based organization with one-tap tag highlighting</li>
+      <li>Outline navigation for long notes, with jump-to-heading</li>
       <li>Floating tag window for quick capture from any app</li>
-      <li>No account, no ads, no tracking of your notes</li>
+      <li>No account, no ads, no analytics on your notes</li>
     </ul>
   </div>
 
   <div class="card">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Install the ssNote app on your Android device.</li>
+      <li>Write notes and organize them with tags and headings — free, no account needed.</li>
+      <li>If you want the extra features, unlock <strong>ssNote Pro</strong> with a one-time purchase inside the app.</li>
+    </ol>
+    <p class="muted">The app is distributed as a signed Android package (APK). Purchases are made from inside the app.</p>
+  </div>
+
+  <div class="card">
     <h2>ssNote Pro</h2>
-    <p class="price">$0.10 <small>USD, one-time purchase</small></p>
+    <p class="price">$0.50 <small>USD, one-time purchase</small></p>
     <p class="muted">A single lifetime purchase unlocks all Pro features. No subscription, no recurring charges. Local sales tax or VAT may be added at checkout.</p>
-    <p class="muted">Purchase inside the Android app. Payments are securely processed by Paddle, our Merchant of Record.</p>
+    <h3>What you get</h3>
+    <ul>
+      <li>Tag organization and tag type conversion</li>
+      <li>Outline navigation with quick tag highlighting</li>
+      <li>Floating tag window for quick capture from any app</li>
+      <li>All future Pro features and updates</li>
+    </ul>
+    <p class="muted">Payment is processed securely by <strong>Dodo Payments</strong>, our Merchant of Record, which handles billing, invoicing and applicable sales tax.</p>
+  </div>
+
+  <div class="card">
+    <h2>Requirements</h2>
+    <ul>
+      <li>Android 13 or later</li>
+      <li>Works fully offline; no account or sign-in</li>
+      <li>Notes are stored locally on your device</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Refunds</h2>
+    <p>You can request a full refund within 14 days of purchase. See our <a href="https://flylin32.github.io/ssnote-checkout/refunds.html">Refund Policy</a> for details.</p>
   </div>
 
   <div class="card">
@@ -69,7 +105,7 @@
   </div>
 </main>
 <footer class="wrap">
-  <p>© 2026 ssNote. Paddle.com Market Limited acts as Merchant of Record for all purchases.</p>
+  <p>© 2026 ssNote. Dodo Payments acts as Merchant of Record for all purchases.</p>
 </footer>
 </body>
 </html>
