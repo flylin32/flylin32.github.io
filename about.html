@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ssNote — 纯本地的安卓笔记 App | 独立开发者作品</title>
+<meta name="description" content="ssNote 是一款纯本地的安卓笔记 App：用标签代替文件夹，用大纲代替滚动，用悬浮窗代替切换 App。由独立开发者 flylin32 开发与维护。">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",Helvetica,Arial,sans-serif; color:#1b1f2a; background:#f5f6fa; line-height:1.8; }
+  header { background:#0f1220; color:#fff; padding:52px 20px 44px; }
+  .wrap { max-width:860px; margin:0 auto; }
+  header h1 { margin:0 0 10px; font-size:32px; letter-spacing:-0.5px; }
+  header p { margin:0 0 20px; color:#b9bed0; font-size:16px; max-width:640px; }
+  .btn { display:inline-block; background:#6c5ce7; color:#fff; text-decoration:none; padding:11px 20px; border-radius:10px; font-weight:600; font-size:15px; margin:0 10px 8px 0; }
+  .btn.ghost { background:transparent; border:1px solid #3b4060; color:#dfe2f0; }
+  nav { margin-top:24px; }
+  nav a { color:#cfd3e6; text-decoration:none; margin-right:18px; font-size:14px; }
+  nav a:hover { color:#fff; }
+  main { padding:36px 20px 60px; }
+  .card { background:#fff; border:1px solid #e6e8f0; border-radius:14px; padding:26px; margin-bottom:18px; }
+  h2 { font-size:19px; margin:0 0 12px; }
+  h3 { font-size:15px; margin:18px 0 6px; }
+  ul { padding-left:20px; margin:8px 0 0; }
+  li { margin:6px 0; }
+  a { color:#6c5ce7; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:16px; }
+  .shots figure { margin:0; }
+  .shots img { width:100%; border-radius:12px; border:1px solid #e6e8f0; display:block; }
+  .shots figcaption { font-size:13px; color:#5b6274; margin-top:8px; text-align:center; }
+  .price { font-size:30px; font-weight:700; margin:4px 0 2px; }
+  .price small { font-size:14px; font-weight:500; color:#5b6274; }
+  .muted { color:#5b6274; font-size:14px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin-top:10px; }
+  th,td { border:1px solid #e6e8f0; padding:8px 10px; text-align:left; }
+  th { background:#f7f8fc; font-weight:600; }
+  footer { color:#5b6274; font-size:13px; padding:0 20px 44px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>ssNote</h1>
+    <p>一款纯本地的安卓笔记 App。用标签代替文件夹，用大纲代替滚动，用悬浮窗代替切换 App。独立开发，长期维护。</p>
+    <a class="btn" href="https://afdian.com/a/tiedan">支持开发 / 解锁 Pro</a>
+    <a class="btn ghost" href="#shots">查看界面</a>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="about.html">产品介绍</a>
+      <a href="https://flylin32.github.io/ssnote-checkout/pricing.html">定价</a>
+      <a href="https://github.com/flylin32">GitHub</a>
+      <a href="mailto:flythothesky@qq.com">联系作者</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="card" id="shots">
+    <h2>真实界面</h2>
+    <p class="muted">以下均为 App 在真机上的实际截图，非渲染图。</p>
+    <div class="shots">
+      <figure>
+        <img src="shot-2.jpg" alt="ssNote 首页：标签卡片与笔记列表">
+        <figcaption>首页：标签卡片 + 笔记列表</figcaption>
+      </figure>
+      <figure>
+        <img src="shot-1.jpg" alt="ssNote 编辑器：标题级别滑块与底部工具栏">
+        <figcaption>编辑器：标题级别滑块 / 工具栏</figcaption>
+      </figure>
+      <figure>
+        <img src="shot-3.jpg" alt="ssNote 长文笔记：大纲层级与待办清单">
+        <figcaption>长文笔记：大纲层级 + 待办</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>这个 App 是什么</h2>
+    <p>ssNote 是一款面向长文本记录的安卓笔记工具。它只做两件事，并把这两件事做到底：<strong>用标签组织内容</strong>，<strong>用大纲定位内容</strong>。</p>
+
+    <h3>为什么是标签，不是文件夹</h3>
+    <p>文件夹要求你在写之前先想好"这属于哪一类"，而想法往往在写完之后才清晰。标签没有层级负担：一篇笔记可以同时属于「工作」和「灵感」，之后按任意组合筛选。</p>
+
+    <h3>为什么是大纲，不是滚动</h3>
+    <p>一千字的笔记里找一个标题，滚动是最低效的方式。ssNote 在阅读时实时生成大纲，点标题直接跳转，并且跳转后不会弹回顶部。</p>
+
+    <h3>为什么有悬浮窗</h3>
+    <p>记录最大的敌人不是没时间，是"要切 App"这个动作本身。悬浮标签窗可以浮在任何应用之上，写一句、收起，继续你原本在做的事。</p>
+
+    <h3>数据在哪里</h3>
+    <p>只在你手机上。没有账号、没有登录、没有云同步、没有分析或广告 SDK。卸载即删除。</p>
+  </div>
+
+  <div class="card">
+    <h2>核心功能</h2>
+    <ul>
+      <li><strong>标签组织</strong>：多标签交叉，支持标签整理与类型转换</li>
+      <li><strong>大纲导航</strong>：H1–H5 五级标题，一键跳转，跳转后不回弹</li>
+      <li><strong>悬浮标签窗</strong>：可在任意 App 上层唤起，快速记录</li>
+      <li><strong>待办清单</strong>：笔记内直接写 [x] / [ ]</li>
+      <li><strong>完全离线</strong>：不联网也能使用全部功能</li>
+      <li><strong>通知栏置顶</strong>：把当前笔记固定在通知栏</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>和常见笔记工具的区别</h2>
+    <table>
+      <tr><th>维度</th><th>ssNote</th><th>云端笔记类产品</th></tr>
+      <tr><td>组织方式</td><td>标签 + 大纲</td><td>文件夹 / 数据库 / 块</td></tr>
+      <tr><td>长文导航</td><td>实时大纲一键跳转</td><td>多数依赖手动滚动</td></tr>
+      <tr><td>任意 App 内记录</td><td>支持（悬浮窗）</td><td>需切换应用</td></tr>
+      <tr><td>数据位置</td><td>仅本机</td><td>厂商服务器</td></tr>
+      <tr><td>是否需要账号</td><td>不需要</td><td>通常需要</td></tr>
+      <tr><td>付费方式</td><td>一次买断</td><td>多为订阅制</td></tr>
+    </table>
+    <p class="muted" style="margin-top:12px">需要说明的短板：目前仅支持 Android；没有云同步与多设备共享；无 Markdown 导出；无协作功能。</p>
+  </div>
+
+  <div class="card">
+    <h2>获取与支持</h2>
+    <p class="price">¥9.9 <small>CNY · 首发价（原价 ¥19.9）· 一次买断</small></p>
+    <p class="muted">App 本体可免费试用 7 天。若你觉得它有用，可以通过爱发电支持后续开发，并获得 Pro 解锁码。</p>
+    <p><a class="btn" href="https://afdian.com/a/tiedan">前往爱发电支持 / 获取 Pro</a></p>
+    <p class="muted">也可以直接在爱发电搜索作者主页：<a href="https://afdian.com/a/tiedan">afdian.com/a/tiedan</a></p>
+  </div>
+
+  <div class="card">
+    <h2>关于作者</h2>
+    <p>ssNote 由独立开发者 <strong>flylin32</strong> 独立设计、开发与维护，包括界面、编辑器、悬浮窗与数据存储的全部实现。</p>
+    <ul>
+      <li>项目官网：<a href="https://flylin32.github.io/">flylin32.github.io</a></li>
+      <li>GitHub：<a href="https://github.com/flylin32">github.com/flylin32</a></li>
+      <li>爱发电主页：<a href="https://afdian.com/a/tiedan">afdian.com/a/tiedan</a></li>
+      <li>联系方式：<a href="mailto:flythothesky@qq.com">flythothesky@qq.com</a></li>
+    </ul>
+    <p class="muted">源代码未公开。如需合作或反馈，欢迎通过邮件或爱发电私信联系。</p>
+  </div>
+</main>
+
+<footer class="wrap">
+  <p>© 2026 ssNote · 由独立开发者 flylin32 制作 · 付款由爱发电（Afdian）代收</p>
+</footer>
+</body>
+</html>
